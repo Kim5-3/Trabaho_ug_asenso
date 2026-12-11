@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- Trabaho ug Asenso mark: the climb (asenso) over the river. Ink #0B3C46, signal yellow #F2B61F. -->
+  <rect width="96" height="96" rx="21" fill="#0B3C46"/>
+  <path d="M14 64 L48 17 L82 64 H65 L48 40.5 L31 64 Z" fill="#F2B61F"/>
+  <path d="M18 77 C28 70.5 38 70.5 48 77 C58 83.5 68 83.5 78 77" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round"/>
+</svg>

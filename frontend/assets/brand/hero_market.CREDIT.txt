@@ -1,0 +1,11 @@
+hero_market.jpg
+
+Photo: "Cabadbaran Public Market" by Lucky Ambago Purok Otso (own work, 16 September 2018)
+Source: https://commons.wikimedia.org/wiki/File:Cabadbaran_Public_Market.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+         https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes: resized to 2400 px wide and recompressed. In the app it is shown under a teal colour overlay.
+This copy (hero_market.jpg) is shared under the same CC BY-SA 4.0 licence.
+
+The credit is shown on the home page hero and on the About page. Keep it if the photo is used.
